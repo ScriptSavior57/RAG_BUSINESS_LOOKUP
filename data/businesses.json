@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Green Earth Vegan",
+    "category": "Cafe",
+    "location": "Bondi",
+    "description": "Plant-based cafe with smoothies and bowls."
+  },
+  {
+    "name": "Bondi Beach Espresso",
+    "category": "Cafe",
+    "location": "Bondi",
+    "description": "Cozy coffee shop with pastries and light brunch."
+  },
+  {
+    "name": "Sunrise Vegan Diner",
+    "category": "Restaurant",
+    "location": "Sydney CBD",
+    "description": "Casual vegan diner with burgers and salads."
+  },
+  {
+    "name": "Harbour View Bistro",
+    "category": "Restaurant",
+    "location": "Sydney CBD",
+    "description": "Modern Australian cuisine with harbour views."
+  }
+]
